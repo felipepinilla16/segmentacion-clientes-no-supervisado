@@ -1,0 +1,23 @@
+# Dependencias del proyecto de segmentación de clientes.
+# Se usan rangos de versión (mínimo y máximo) para que funcione en distintos computadores
+# sin permitir un salto de versión mayor que pueda romper el código.
+
+# Datos y cálculo numérico
+pandas>=2.2,<4
+numpy>=1.26,<3
+scipy>=1.11,<2
+
+# Aprendizaje no supervisado y preprocesamiento
+scikit-learn>=1.4,<2
+joblib>=1.3,<2
+
+# Visualización
+matplotlib>=3.8,<4
+seaborn>=0.13,<0.14
+
+# Notebooks
+notebook>=7,<8
+ipykernel>=6.29,<7
+
+# Prototipo de visualización (deployment/app.py): descomentar cuando se construya la app
+# streamlit>=1.35,<2
