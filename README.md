@@ -133,7 +133,7 @@ Los notebooks usan rutas relativas desde la carpeta `notebooks/`, por lo que deb
 
 ## Integrantes
 
-- _Nombre del integrante 1_
-- _Nombre del integrante 2_
+- Jefferson Felipe Pinilla
+- Natanael Barrera Carreño
 
 Ingeniería de Sistemas · Analítica de Datos
