@@ -11,8 +11,8 @@ Proyecto académico de analítica de datos para la carrera de Ingeniería de Sis
 | Limpieza y preprocesamiento | `notebooks/02_limpieza.ipynb` y `src/preprocessing.py` | Listo |
 | Modelamiento y evaluación | `notebooks/03_modelamiento_segmentacion.ipynb`, `src/clustering.py` y `src/evaluation.py` | Listo |
 | Perfilamiento de segmentos | `notebooks/04_perfilamiento_segmentos.ipynb` | Listo |
-| Prototipo de visualización | `deployment/app.py` | Pendiente |
-| Presentación | `presentation/` | Pendiente |
+| Prototipo de visualización | `deployment/app.py` (ejecutar con `streamlit run deployment/app.py`) | Listo |
+| Presentación | `presentation/Segmentacion_clientes.pdf` | Listo |
 
 ## Enfoque metodológico
 
@@ -133,7 +133,7 @@ Los notebooks usan rutas relativas desde la carpeta `notebooks/`, por lo que deb
 
 ## Integrantes
 
-- Jefferson Felipe Pinilla
-- Natanael Barrera Carreño
+- _Nombre del integrante 1_
+- _Nombre del integrante 2_
 
 Ingeniería de Sistemas · Analítica de Datos
