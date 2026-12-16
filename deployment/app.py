@@ -107,7 +107,10 @@ with tab_uno:
         else:
             st.success(f"Asignación clara (margen {m:.2f}).")
 
-        comparacion = pd.DataFrame({"Cliente": pd.Series(valores), "Mediana del segmento": fila[VARIABLES].astype(float)})
+        datos_cliente = preprocesador.limpiar(pd.DataFrame([valores]))[VARIABLES].iloc[0]   # con el pago mínimo estimado si faltaba
+        comparacion = pd.DataFrame({"Cliente": datos_cliente.astype(float), "Mediana del segmento": fila[VARIABLES].astype(float)})
+        if desconocido:
+            comparacion = comparacion.rename(index={"MINIMUM_PAYMENTS": "MINIMUM_PAYMENTS (estimado)"})
         st.dataframe(comparacion.round(2))
         st.markdown(f"**Estrategia sugerida (hipótesis):** {fila['estrategia']}")
 
